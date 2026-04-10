@@ -1,0 +1,174 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:sans-serif;
+}
+
+body{
+background:linear-gradient(120deg,#89f7fe,#66a6ff);
+color:#222;
+}
+
+/* HEADER */
+header{
+display:flex;
+justify-content:space-between;
+padding:15px 40px;
+background:rgba(0,0,0,0.6);
+color:white;
+position:sticky;
+background-color: #66a6ff;
+top:0;
+}
+
+nav a{
+color:white;
+margin:10px;
+text-decoration:none;
+}
+
+/* HERO */
+.hero{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+background:url('https://th.bing.com/th/id/OIP.VEaYTjw6Smrw5udWq6exWQHaE7?w=258&h=180&c=7&r=0&o=5&dpr=1.3&pid=1.7');
+background-size:cover;
+color:white;
+}
+
+.hero h2{
+font-size:45px;
+}
+
+.hero button{
+padding:12px 30px;
+border:none;
+color:black;
+border-radius:25px;
+cursor:pointer;
+box-shadow:0 0 20px #ff4081;
+}
+
+/* DOG CARDS */
+section{
+padding:60px 20px;
+text-align:center;
+}
+
+.dog-container{
+display:flex;
+gap:20px;
+justify-content:center;
+flex-wrap:wrap;
+}
+
+.dog-card{
+position:relative;
+width:250px;
+border-radius:15px;
+overflow:hidden;
+}
+
+.dog-card img{
+width:100%;
+height:300px;
+object-fit:cover;
+}
+
+.overlay{
+position:absolute;
+bottom:0;
+background:rgba(0,0,0,0.6);
+color:white;
+width:100%;
+padding:20px;
+transform:translateY(100%);
+transition:0.4s;
+}
+
+.dog-card:hover .overlay{
+transform:translateY(0);
+}
+
+/* GLASS */
+.glass{
+background:rgba(255,255,255,0.2);
+backdrop-filter:blur(10px);
+border-radius:15px;
+margin:20px;
+}
+
+/* GRID */
+.grid{
+display:flex;
+gap:20px;
+justify-content:center;
+flex-wrap:wrap;
+}
+
+.box{
+background:white;
+padding:20px;
+border-radius:10px;
+width:150px;
+transition:0.3s;
+}
+
+.box:hover{
+transform:scale(1.1);
+}
+
+/* RESCUE */
+.rescue-container{
+display:flex;
+gap:20px;
+justify-content:center;
+flex-wrap:wrap;
+}
+
+.rescue-card{
+background:white;
+padding:30px;
+border-radius:15px;
+width:250px;
+box-shadow:0 5px 15px rgba(0,0,0,0.2);
+transition:0.3s;
+}
+
+.rescue-card:hover{
+transform:translateY(-10px);
+}
+
+.rescue-card button{
+margin-top:10px;
+padding:10px;
+border:none;
+background:#ff5252;
+color:white;
+border-radius:10px;
+}
+
+form{
+display:flex;
+flex-direction:column;
+width:300px;
+margin:auto;
+}
+
+input,textarea{
+margin:10px;
+padding:10px;
+border:none;
+border-radius:5px;
+}
+
+footer{
+background:black;
+color:white;
+padding:20px;
+text-align:center;
+}
